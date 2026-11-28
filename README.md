@@ -35,3 +35,17 @@ La progresión busca que las victorias permitan desarrollar un personaje cada ve
 ## Estado del proyecto
 
 Este repositorio es la base de desarrollo de Stickmaster. Las características descritas representan el diseño previsto; su implementación se irá incorporando y verificando por etapas.
+
+
+## Identidad visual oficial
+
+El logotipo oficial de **Stick Master** y los recursos base del ícono de Android quedan definidos en este repositorio:
+
+- Logotipo vectorial editable: [`branding/stickmaster-logo.svg`](branding/stickmaster-logo.svg).
+- Dibujo vectorial del ícono: [`android/app/src/main/res/drawable/ic_stickmaster_foreground.xml`](android/app/src/main/res/drawable/ic_stickmaster_foreground.xml).
+- Ícono adaptable de Android: [`android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml`](android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml).
+- Fondo del ícono: [`android/app/src/main/res/values/stickmaster_colors.xml`](android/app/src/main/res/values/stickmaster_colors.xml).
+
+**Regla de marca:** estos archivos son la identidad visual oficial del proyecto y no deben rediseñarse ni reemplazarse sin autorización expresa.
+
+**Nota de integración:** el repositorio todavía no contiene una aplicación Android compilable. Cuando se incorpore el proyecto Android, habrá que vincular estos recursos con el nombre visible **Stick Master** y comprobar el ícono en el APK instalado.
