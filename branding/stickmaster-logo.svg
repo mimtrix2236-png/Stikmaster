@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">Stick Master</title><desc id="desc">Dark shield emblem with a stylized stick fighter and electric blue and orange energy accents, alongside the Stick Master wordmark.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10182B"/><stop offset="1" stop-color="#050811"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#54E7FF"/><stop offset="1" stop-color="#237BFF"/></linearGradient>
+ <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFE36B"/><stop offset="1" stop-color="#FF663D"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="520" rx="54" fill="url(#bg)"/>
+<path d="M260 35 440 105 426 300Q414 420 260 480 106 420 94 300L80 105Z" fill="#111D34" stroke="url(#blue)" stroke-width="12"/>
+<path d="M260 67 408 124 397 294Q386 393 260 447 134 393 123 294L112 124Z" fill="none" stroke="#29456D" stroke-width="5"/>
+<g filter="url(#glow)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+ <circle cx="260" cy="165" r="34" stroke="#F5F8FF" stroke-width="13"/>
+ <path d="M260 205 260 302M260 230 188 278M260 230 333 270M260 302 204 373M260 302 324 370" stroke="url(#blue)" stroke-width="18"/>
+ <path d="M165 260 126 220M355 252 394 210" stroke="url(#orange)" stroke-width="12"/>
+ <path d="M160 205 123 174M360 196 399 164" stroke="#F8FBFF" stroke-width="7"/>
+</g>
+<path d="M175 390 260 420 345 390" fill="none" stroke="url(#orange)" stroke-width="9" stroke-linecap="round"/>
+<text x="500" y="250" fill="#F7FAFF" font-family="Arial, Helvetica, sans-serif" font-size="116" font-weight="900" letter-spacing="3">STICK</text>
+<text x="500" y="365" fill="url(#blue)" font-family="Arial, Helvetica, sans-serif" font-size="116" font-weight="900" letter-spacing="3">MASTER</text>
+<path d="M505 405H1060" stroke="url(#orange)" stroke-width="9" stroke-linecap="round"/>
+<text x="508" y="460" fill="#AAB9D2" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" letter-spacing="8">FIGHT • SURVIVE • EVOLVE</text>
+</svg>
